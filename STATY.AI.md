@@ -53,7 +53,7 @@ The app also includes a terminal window for Python-related output, giving you a 
 
 **Happy chatting with your AI!**
 
-**STATY.AI source code:** For developers who prefer the source code, the STATY.AI project is available [here](https://github.com/quant-works/STATY_AI). 
+**STATY.AI source code:** For developers who prefer the source code, the STATY.AI project is available [here](https://github.com/quant-works/STATY.AI). 
 
 
 
