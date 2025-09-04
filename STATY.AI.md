@@ -16,7 +16,7 @@ Download and install Ollama from https://ollama.com.
 
 
 **2. Download and Extract the STATY.AI App:**  
-Download the app for your operating system from [here](https://netcase.hs-osnabrueck.de/index.php/s/7T4dQJhPnOiemgx). 
+Download the app for your operating system from [here](https://netcase.hs-osnabrueck.de/index.php/s/7T4dQJhPnOiemgx).  
 In case you're looking for a document-classifier version of STATY.AI, you can find it [here](https://netcase.hs-osnabrueck.de/index.php/s/GZ5JndL9Rh4rtIC).
 > [!TIP]
 > For faster extraction, right-click on the downloaded file and select "7-Zip" -> "Extract Here". If you don't have 7-Zip, you can download it for free from 7-Zip: https://7-zip.de/. Extracting with 7-Zip should take about 2 minutes.
