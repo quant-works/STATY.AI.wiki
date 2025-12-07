@@ -1,4 +1,4 @@
-**STATY.AI** is an open-source web app that lets you download and run open-source Large Language Models (LLMs) locally on your PC with a user-friendly interface.  
+**STATY.AI** is an open-source web app that lets you download and run open-source Large Language Models (LLMs) locally on your PC with a user-friendly interface.  It also features Retrieval-Augmented Generation (RAG) and built-in agents for automatic document and image analysis. 
 
 This guide explains how to get started with the STATY.AI portable version. This means you don't need Python installed - everything is bundled in a single folder! When you're done using it, simply delete the folder. 
 
@@ -17,7 +17,6 @@ Download and install Ollama from https://ollama.com.
 
 **2. Download and Extract the STATY.AI App:**  
 Download the app for your operating system from [here](https://netcase.hs-osnabrueck.de/index.php/s/7T4dQJhPnOiemgx).  
-In case you're looking for a document-classifier version of STATY.AI, you can find it [here](https://netcase.hs-osnabrueck.de/index.php/s/GZ5JndL9Rh4rtIC).
 > [!TIP]
 > For faster extraction, right-click on the downloaded file and select "7-Zip" -> "Extract Here". If you don't have 7-Zip, you can download it for free from 7-Zip: https://7-zip.de/. Extracting with 7-Zip should take about 2 minutes.
 
